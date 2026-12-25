@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi everyone, I'm GreenMagnet84
 
-<!--
-**GreenMagnet84/GreenMagnet84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer · learning Vietnamese
 
-Here are some ideas to get you started:
+### When I'm not coding
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Enjoys tennis
+- A firm believer in good documentation
+
+### Off the clock
+
+- ⚡ I learned Git before I learned HTML.
+
+### Tech I use
+
+- PHP, Perl, Rust, Haskell, C++ & Python, Java & Kotlin, JavaScript & React
+
+### Things I'm into
+
+- APIs
+- developer tooling
+- debugging
+
+### These days
+
+- 🔨 Building a static site generator
+- 🧪 Exploring Linux
+- 📚 Learning C and Swift
